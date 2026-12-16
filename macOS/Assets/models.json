@@ -1,0 +1,334 @@
+[
+  {
+    "id": "lfm",
+    "name": "LFM2.5 350M",
+    "detail": "Lightest · 4-bit MLX",
+    "family": "lfm",
+    "repo": "LiquidAI/LFM2.5-350M-MLX-4bit",
+    "revision": "f6cb4e006bb7a2d8a6afa14ec0a53e0586f65a5b",
+    "files": [
+      {
+        "name": "chat_template.jinja",
+        "bytes": 2607,
+        "sha256": "1a2d8281b5477abb5bb1cebd69d7d1ee389e074656ca5f5e0ef6ae56d6ae65c1"
+      },
+      {
+        "name": "config.json",
+        "bytes": 1714,
+        "sha256": "9a8d76fffac255e7aeba7f154fd493e5b42c55b8bf150cc3478484adec6a98ed"
+      },
+      {
+        "name": "generation_config.json",
+        "bytes": 132,
+        "sha256": "1c72d35bb46c5102537eb114fea9a5c10ef928cc813401c3c12aef399c1f8e5d"
+      },
+      {
+        "name": "model.safetensors",
+        "bytes": 221809325,
+        "sha256": "f17b51362f7aa11a8dffafa6f44c625d5d695b2f76122eed11525104810ae809"
+      },
+      {
+        "name": "model.safetensors.index.json",
+        "bytes": 23413,
+        "sha256": "be372bf2e03a849a8f01821a2e35ffc44840a86d3132ad7e8f2cef5ea655b50f"
+      },
+      {
+        "name": "tokenizer.json",
+        "bytes": 4733389,
+        "sha256": "df1d8d5ec5d091b460562ffd545e4a5e91d17d4a0db7ebe733be34ed374377bd"
+      },
+      {
+        "name": "tokenizer_config.json",
+        "bytes": 489,
+        "sha256": "75c287923e252b08b0a0f1c367bbe557ab23a681d0b71c5a34e0932ddbe2f5ee"
+      }
+    ]
+  },
+  {
+    "id": "lfm-1b",
+    "name": "LFM2.5 1.2B",
+    "detail": "Instruct · 4-bit MLX",
+    "family": "lfm",
+    "repo": "LiquidAI/LFM2.5-1.2B-Instruct-MLX-4bit",
+    "revision": "7ccafdb04c36936f4f1c4685198c6c9a40275932",
+    "files": [
+      {
+        "name": "chat_template.jinja",
+        "bytes": 1836,
+        "sha256": "3acb41f339d069a43037e6b9a9715cbeece8874eb25a7cabf1a33903d7724d6d"
+      },
+      {
+        "name": "config.json",
+        "bytes": 1572,
+        "sha256": "3201758c1b68e92a8102583626b0d76f70ff4c6fc2e2b99d32e96cdbe6788cea"
+      },
+      {
+        "name": "generation_config.json",
+        "bytes": 132,
+        "sha256": "5ffd97da1dec4308543894569662d96e923ed01f7a9d8c7ff5aea7f800738cbd"
+      },
+      {
+        "name": "model.safetensors.index.json",
+        "bytes": 23414,
+        "sha256": "3074009e9be56358bf8edc25354572cbca2b5a625e02f8a2c2789a656f51f5a1"
+      },
+      {
+        "name": "special_tokens_map.json",
+        "bytes": 434,
+        "sha256": "742aefe2b7dec496e8caffdba03a75d0c1a9925d53bd3f3e0d388c96b591b6f4"
+      },
+      {
+        "name": "tokenizer.json",
+        "bytes": 4733389,
+        "sha256": "df1d8d5ec5d091b460562ffd545e4a5e91d17d4a0db7ebe733be34ed374377bd"
+      },
+      {
+        "name": "tokenizer_config.json",
+        "bytes": 92225,
+        "sha256": "2a52ec012d3df831ba434b081bef3726a6ee22501f062ad8353c557a0cfa0d01"
+      },
+      {
+        "name": "model.safetensors",
+        "bytes": 658540250,
+        "sha256": "d837f243744bbdbe7dd032f90b482a1c45d5b6035b25c1d7804d0f4c74b5c004"
+      }
+    ]
+  },
+  {
+    "id": "qwen-4b",
+    "name": "Qwen3 4B",
+    "detail": "Instruct · 4-bit MLX",
+    "family": "qwen",
+    "repo": "mlx-community/Qwen3-4B-Instruct-2507-4bit",
+    "revision": "50d427756c6b1b2fe0c0a10f67fbda1fc8e82c1b",
+    "files": [
+      {
+        "name": "added_tokens.json",
+        "bytes": 707,
+        "sha256": "c0284b582e14987fbd3d5a2cb2bd139084371ed9acbae488829a1c900833c680"
+      },
+      {
+        "name": "chat_template.jinja",
+        "bytes": 4040,
+        "sha256": "40c21f34cf67d8c760ef72f8ad3ae5afad514299d4b06e91dd9a8d705af7b541"
+      },
+      {
+        "name": "config.json",
+        "bytes": 938,
+        "sha256": "574349e5a343236546fda55e4744a76e181f534182d7dc60ff1bad7e7a502849"
+      },
+      {
+        "name": "generation_config.json",
+        "bytes": 238,
+        "sha256": "835fffe355c9438e7a25be099b3fccaa98350b83451f9fd2d99512e74f1ade48"
+      },
+      {
+        "name": "merges.txt",
+        "bytes": 1671853,
+        "sha256": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5"
+      },
+      {
+        "name": "model.safetensors.index.json",
+        "bytes": 63964,
+        "sha256": "388d811b8b7c2608dd04cce1bcb04a8bf715d19b42790894e6d3427ff429a777"
+      },
+      {
+        "name": "special_tokens_map.json",
+        "bytes": 613,
+        "sha256": "76862e765266b85aa9459767e33cbaf13970f327a0e88d1c65846c2ddd3a1ecd"
+      },
+      {
+        "name": "tokenizer.json",
+        "bytes": 11422654,
+        "sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4"
+      },
+      {
+        "name": "tokenizer_config.json",
+        "bytes": 5440,
+        "sha256": "4397cc477eb6d79715ccd2000accd6b3531928f30029665832fa1b255f24d2b9"
+      },
+      {
+        "name": "vocab.json",
+        "bytes": 2776833,
+        "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+      },
+      {
+        "name": "model.safetensors",
+        "bytes": 2263022417,
+        "sha256": "2a73c6c248601ab904e035548abd8e6abb65ea27dcb5f342fb0a8910eb44173f"
+      }
+    ]
+  },
+  {
+    "id": "lfm2-24b",
+    "name": "LFM2 24B A2B",
+    "detail": "2B active · 4-bit MLX",
+    "family": "lfm",
+    "repo": "LiquidAI/LFM2-24B-A2B-MLX-4bit",
+    "revision": "fb67c8c23d38cd4d7a9a6415ab80eefe83feecae",
+    "files": [
+      {
+        "name": "chat_template.jinja",
+        "bytes": 2553,
+        "sha256": "013eed60546434b6967e3483153d8c5c37abcb1d667f8b1f914683f2a9411531"
+      },
+      {
+        "name": "config.json",
+        "bytes": 10207,
+        "sha256": "e26789e2b90fc1df91084e9e35c2a0258f06628d2bb589d356ed9f45ae301057"
+      },
+      {
+        "name": "model.safetensors.index.json",
+        "bytes": 86864,
+        "sha256": "0e4cf4215df541ff9288fd5859b65296d758d88b20a0f1a65c8535dd06d68928"
+      },
+      {
+        "name": "tokenizer.json",
+        "bytes": 4733383,
+        "sha256": "2221c71b5dce048a8abae62843b92bd7deec13cc153f95fa6e3327a47b79a7da"
+      },
+      {
+        "name": "tokenizer_config.json",
+        "bytes": 558,
+        "sha256": "06846f034523288692f879c3c385b5b59c287bc2f90d95b667196c361d92aade"
+      },
+      {
+        "name": "model-00001-of-00003.safetensors",
+        "bytes": 5288433923,
+        "sha256": "d4f6c87a9349f48bd3e3cbaf518a0067839ad45652d6f98cd9f310888d8e2b70"
+      },
+      {
+        "name": "model-00002-of-00003.safetensors",
+        "bytes": 5348721798,
+        "sha256": "f4eab50953d95f925414839b10d8a64831a878069e9046babbbe192e2a2653df"
+      },
+      {
+        "name": "model-00003-of-00003.safetensors",
+        "bytes": 2778021785,
+        "sha256": "0627ab45b315a3d1eb9f390fb4b287811f489d42392a6b2dcbfd63240014acd0"
+      }
+    ]
+  },
+  {
+    "id": "qwen-30b",
+    "name": "Qwen3 30B A3B",
+    "detail": "3B active · 4-bit MLX",
+    "family": "qwen",
+    "repo": "mlx-community/Qwen3-30B-A3B-Instruct-2507-4bit",
+    "revision": "e9675aa3ca5f900ccef55267914466d55ab325fa",
+    "files": [
+      {
+        "name": "added_tokens.json",
+        "bytes": 707,
+        "sha256": "c0284b582e14987fbd3d5a2cb2bd139084371ed9acbae488829a1c900833c680"
+      },
+      {
+        "name": "chat_template.jinja",
+        "bytes": 4040,
+        "sha256": "40c21f34cf67d8c760ef72f8ad3ae5afad514299d4b06e91dd9a8d705af7b541"
+      },
+      {
+        "name": "config.json",
+        "bytes": 10866,
+        "sha256": "e1caf81b25b71686af871f1147290a81cbcb81283b638f98957293990e031417"
+      },
+      {
+        "name": "generation_config.json",
+        "bytes": 239,
+        "sha256": "19d306dd769db12a9d710b44cf7f83b635efbe5166b84fb4358a08fb7d88bb53"
+      },
+      {
+        "name": "merges.txt",
+        "bytes": 1671853,
+        "sha256": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5"
+      },
+      {
+        "name": "model.safetensors.index.json",
+        "bytes": 119598,
+        "sha256": "c100efb419233c6be585014ebd9f5a8c2a4fe9de63be6271172f0f70f1c315ea"
+      },
+      {
+        "name": "special_tokens_map.json",
+        "bytes": 613,
+        "sha256": "76862e765266b85aa9459767e33cbaf13970f327a0e88d1c65846c2ddd3a1ecd"
+      },
+      {
+        "name": "tokenizer.json",
+        "bytes": 11422654,
+        "sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4"
+      },
+      {
+        "name": "tokenizer_config.json",
+        "bytes": 5404,
+        "sha256": "355f2b4e5bad7b01f11ef6cb68ebc176f61b95c3276092ea225b1bea0e01e95c"
+      },
+      {
+        "name": "vocab.json",
+        "bytes": 2776833,
+        "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+      },
+      {
+        "name": "model-00001-of-00004.safetensors",
+        "bytes": 5321473414,
+        "sha256": "70919a0f0b7d86c3100e30dfc2c72eb29909b841f9414b9c5ae3e8673ec9ff8c"
+      },
+      {
+        "name": "model-00002-of-00004.safetensors",
+        "bytes": 5366644780,
+        "sha256": "1a0387973b19b0bac1201358d1f56989deaf595da34f307ec29777fa6f8469b8"
+      },
+      {
+        "name": "model-00003-of-00004.safetensors",
+        "bytes": 5276887419,
+        "sha256": "d1a627729b2791dba7db5cda5dd0d24ea4c44c5131981c258598d5d0c80e0df3"
+      },
+      {
+        "name": "model-00004-of-00004.safetensors",
+        "bytes": 1216066381,
+        "sha256": "b02f0e9f626bd2f5bb41e057216c9d6f594ddeac91cc3f2161cc935d050a12c6"
+      }
+    ]
+  },
+  {
+    "id": "caramel-2",
+    "repo": "naklecha/caramel-2",
+    "revision": "c9d3330b16626cbbf49339387c67386326aed792",
+    "files": [
+      {
+        "name": "config.json",
+        "bytes": 4171,
+        "sha256": "8e1d5c0363d9cc824d7ac4030c7e67234c4a518566d9ad15b9275b634d2b937e"
+      },
+      {
+        "name": "tokenizer.json",
+        "bytes": 3676772,
+        "sha256": "f8984687e4a92a3503d521396d454b7d68e9fdaab2a0288eb3536c7c1aa4bc20"
+      },
+      {
+        "name": "model.safetensors",
+        "bytes": 2201743416,
+        "sha256": "8b450164f911c252e4bf3c6814acc4baf7c1c77d9c991fa0c129da07a87ff08a"
+      },
+      {
+        "name": "vocoder.safetensors",
+        "bytes": 182957428,
+        "sha256": "ca9f684d651c06ce388a091300afac81675102c10a11b39f4454adc721fe1e73"
+      },
+      {
+        "name": "voices.safetensors",
+        "bytes": 1789343,
+        "sha256": "d7d9b56e15e1a2be6a4200cfae415a86f3c91ef6122a85a1a35ff747dd6f76f1"
+      },
+      {
+        "name": "LICENSE",
+        "bytes": 11358,
+        "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+      },
+      {
+        "name": "NOTICE",
+        "bytes": 517,
+        "sha256": "fbcaaf333db910e44f017df16ef68cc35e75f0e822a4a09b4f06dd9e67404ce1"
+      }
+    ]
+  }
+]

@@ -1,0 +1,31 @@
+# SwiftPM, Xcode and packaged apps
+.build/
+.swiftpm/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+/dist/
+
+# Local tools and runtime caches
+.codex/
+.venv*/
+__pycache__/
+*.py[cod]
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+
+# Model weights and generated audio
+/weights/
+/generations/
+*.safetensors
+*.npz
+*.wav
+*.mp3
+*.m4a
+*.ogg
+
+# Local configuration and macOS metadata
+.env
+.env.*
+.DS_Store
